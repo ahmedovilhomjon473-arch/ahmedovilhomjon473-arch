@@ -1,16 +1,26 @@
-## Hi there 👋
+```markdown
+# Hi there! 👋 I'm Saidakbarxon
 
-<!--
-**ahmedovilhomjon473-arch/ahmedovilhomjon473-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
+- 👋 My name is **Saidakbarxon**
+- 🎂 I am **13 years old**
+- 📍 I live in **Fergana, Uzbekistan**
+- 💻 I am interested in **programming and technology**
+- 🌱 I am currently learning **coding and improving my programming skills**
+- 🚀 My goal is to become a professional software developer
 
-Here are some ideas to get you started:
+### 🛠️ Technologies I'm Learning
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 GitHub Goals
+- Build useful projects
+- Learn new technologies
+- Share my work with others
+- Improve my coding skills every day
+
+> "Every expert was once a beginner."
+```
